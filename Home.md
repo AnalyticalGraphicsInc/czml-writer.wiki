@@ -7,14 +7,8 @@ czml-writer
 
 This is a library for writing CZML content for use with [Cesium](https://cesiumjs.org/).
 
-## For Everyone
-
 ### Features
 * [Cesium Language (CZML) Guide](CZML-Guide) - describes the CZML specification, which is a work-in-progress.
 
 ### Code
 * [[Quick Start]] - how to get the code, build, and run.
-
-## For Contributors
-
-* [[Contributor's Guide]] - setting up a development environment and contributing code.
