@@ -12,10 +12,10 @@ Binary releases are available for download on the [releases page](https://github
 
 #### .NET
 
-Using Visual Studio 2019 on Windows:
+Using Visual Studio 2022:
 * Open `DotNet\CesiumLanguageWriter.sln`
-* Build the solution:  Build - Build Solution (Ctrl + Shift + B)
-* Open one of the included test projects using [NUnit](http://www.nunit.org/) to run unit tests. See the [Contributor's Guide](https://github.com/AnalyticalGraphicsInc/czml-writer/wiki/Contributor's-Guide#wiki-NUnit) for NUnit setup and usage instructions. 
+* Build the solution.
+* Run unit tests in the `CesiumLanguageWriterTests` project using [NUnit](http://www.nunit.org/)
 
 #### Java:
 
