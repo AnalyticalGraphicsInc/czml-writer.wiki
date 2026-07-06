@@ -46,6 +46,13 @@ The material to use to draw the path.
 Default: `solid white`
 
 
+**materialMode** - [[PathMode]]
+
+Whether the material applies to the whole path or portions of the path.
+
+Default: `WHOLE`
+
+
 **distanceDisplayCondition** - [[DistanceDisplayCondition]]
 
 The display condition specifying at what distance from the camera this path will be displayed.

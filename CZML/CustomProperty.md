@@ -107,6 +107,11 @@ The property specified as four values `[NearDistance, NearValue, FarDistance, Fa
 The property specified as a 4-dimensional unit magnitude quaternion, specified as `[X, Y, Z, W]`.
 
 
+**pathMode** - [[PathModeValue]]
+
+The property specified as a path mode.
+
+
 **shadowMode** - [[ShadowModeValue]]
 
 The property specified as a shadow mode.
