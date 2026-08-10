@@ -22,9 +22,23 @@ Default: `true`
 The list of directions defining the custom sensor.
 
 
+**minimumRadius** - [[Double]]
+
+The minimum radial limit of the sensor.
+
+Default: `0.0`
+
+
+**maximumRadius** - [[Double]]
+
+The maximum radial limit of the sensor.
+
+Default: `Infinity`
+
+
 **radius** - [[Double]]
 
-The radial limit of the sensor.
+The maximum radial limit of the sensor. Prefer specifying "maximumRadius" instead.
 
 Default: `Infinity`
 
