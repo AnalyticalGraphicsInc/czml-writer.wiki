@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # SensorVolumePortionToDisplay
 
-The part of a sensor that should be displayed.
+The portion of a sensor volume to display.
 
 **Extends**: [[DeletableProperty]]
 
@@ -12,11 +12,11 @@ The part of a sensor that should be displayed.
 
 **portionToDisplay** - [[SensorVolumePortionToDisplayValue]]
 
-The part of a sensor to display.
+The portion of a sensor volume to display.
 
 
 **reference** - [[ReferenceValue]]
 
-The part of a sensor to display, specified as a reference to another property.
+The portion of a sensor volume to display, specified as a reference to another property.
 
 

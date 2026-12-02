@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # CustomPatternSensor
 
-A custom sensor volume taking into account occlusion of an ellipsoid, i.e., the globe.
+A sensor volume originating at an object's position, defined by a list of directions and radial limits.
 
 _Note: This type is an extension and may not be implemented by all CZML clients._
 
@@ -12,96 +12,96 @@ _Note: This type is an extension and may not be implemented by all CZML clients.
 
 **show** - [[Boolean]]
 
-Whether or not the entire custom sensor is shown.
+Whether or not the entire sensor volume will be shown.
 
 Default: `true`
 
 
 **directions** - [[DirectionList]] - **Required**
 
-The list of directions defining the custom sensor.
+The list of directions defining the boundary of the sensor volume.
 
 
 **minimumRadius** - [[Double]]
 
-The minimum radial limit of the sensor.
+The minimum radial extent of the sensor volume, in meters from its origin.
 
 Default: `0.0`
 
 
 **maximumRadius** - [[Double]]
 
-The maximum radial limit of the sensor.
+The maximum radial extent of the sensor volume, in meters from its origin.
 
 Default: `Infinity`
 
 
 **radius** - [[Double]]
 
-The maximum radial limit of the sensor. Prefer specifying "maximumRadius" instead.
+The maximum radial extent of the sensor volume, in meters from its origin. Prefer `maximumRadius` instead.
 
 Default: `Infinity`
 
 
 **showIntersection** - [[Boolean]]
 
-Whether or not the intersection of the sensor with the Earth is shown.
+Whether or not the intersection of the sensor volume with the ellipsoid will be shown.
 
 Default: `true`
 
 
 **intersectionColor** - [[Color]]
 
-The color of the intersection of the sensor with the Earth.
+The color of the line representing the intersection of the sensor volume with the ellipsoid.
 
 Default: `white`
 
 
 **intersectionWidth** - [[Double]]
 
-The width of the intersection in pixels.
+The width, in pixels, of the line representing the intersection of the sensor volume with the ellipsoid.
 
 Default: `1.0`
 
 
 **showLateralSurfaces** - [[Boolean]]
 
-Whether or not the lateral surfaces, i.e., the outer sides of the sensor, are shown.
+Whether or not the lateral surfaces, i.e., the outer sides of the sensor volume, are shown.
 
 Default: `true`
 
 
 **lateralSurfaceMaterial** - [[Material]]
 
-The material to use for the sensor's lateral surface, i.e., the outer sides of the sensor.
+The appearance of the sensor volume's lateral surfaces, i.e., its outer sides.
 
 Default: `solid white`
 
 
 **showEllipsoidSurfaces** - [[Boolean]]
 
-Whether or not ellipsoid surfaces are shown.
+Whether or not the portion of the ellipsoid within the sensor volume will be shown.
 
 Default: `true`
 
 
 **ellipsoidSurfaceMaterial** - [[Material]]
 
-The material to use for the sensor's ellipsoid surfaces.
+The appearance of the surface where the sensor volume intersects the ellipsoid.
 
 Default: `solid white`
 
 
 **showEllipsoidHorizonSurfaces** - [[Boolean]]
 
-Whether or not ellipsoid horizon surfaces are shown.
+Whether or not the surfaces formed where the sensor volume meets the ellipsoid horizon are shown.
 
 Default: `true`
 
 
 **ellipsoidHorizonSurfaceMaterial** - [[Material]]
 
-The material to use for the sensor's ellipsoid horizon surfaces.
+The appearance of the surfaces formed where the sensor volume meets the ellipsoid horizon.
 
 Default: `solid white`
 
@@ -115,91 +115,91 @@ Default: `true`
 
 **domeSurfaceMaterial** - [[Material]]
 
-The material to use for the sensor's dome surfaces.
+The appearance of the sensor volume's dome surfaces.
 
 Default: `solid white`
 
 
 **portionToDisplay** - [[SensorVolumePortionToDisplay]]
 
-What part of the sensor should be displayed.
+The portion of the sensor volume to display.
 
 Default: `COMPLETE`
 
 
 **environmentConstraint** - [[Boolean]]
 
-Whether or not the sensor will be occluded by objects in the current view of the environment, e.g. visible terrain or models.
+Whether or not the sensor volume discards portions occluded by the environment, e.g. terrain or models.
 
 Default: `false`
 
 
 **showEnvironmentOcclusion** - [[Boolean]]
 
-Whether or not the portion of the sensor occluded by the environment will be drawn with the environmentOcclusionMaterial.
+Whether or not the portion of the sensor volume occluded by the environment will be drawn with `environmentOcclusionMaterial`. Requires `environmentConstraint` to be true.
 
 Default: `false`
 
 
 **environmentOcclusionMaterial** - [[Material]]
 
-The material to use for the portion of the sensor occluded by the environment.
+The appearance of the portion of the sensor volume occluded by the environment.
 
 Default: `solid white`
 
 
 **showEnvironmentIntersection** - [[Boolean]]
 
-Whether or not a line showing where the sensor intersects the environment will be drawn.
+Whether or not a line showing where the sensor volume intersects the environment will be drawn.
 
 Default: `false`
 
 
 **environmentIntersectionColor** - [[Color]]
 
-The color of the intersection line between the sensor and the environment.
+The color of the line where the sensor volume intersects the environment.
 
 Default: `white`
 
 
 **environmentIntersectionWidth** - [[Double]]
 
-The width in meters of the intersection line between the sensor and the environment.
+The width of the line where the sensor volume intersects the environment, in meters.
 
 Default: `5.0`
 
 
 **showThroughEllipsoid** - [[Boolean]]
 
-Whether or not a sensor intersecting the ellipsoid is drawn through the ellipsoid and potentially out to the other side.
+Whether or not a sensor volume intersecting the ellipsoid will be drawn through the ellipsoid and potentially out to the other side.
 
 Default: `false`
 
 
 **showViewshed** - [[Boolean]]
 
-Whether or not the viewshed of the sensor will be drawn.
+Whether or not the viewshed will be shown. A viewshed classifies geometry within the sensor volume as visible or occluded from its origin.
 
 Default: `false`
 
 
 **viewshedVisibleColor** - [[Color]]
 
-The color of the scene geometry that is visible to the sensor.
+The color of geometry within the sensor volume that is visible from its origin.
 
 Default: `lime, 50% transparent`
 
 
 **viewshedOccludedColor** - [[Color]]
 
-The color of the scene geometry that is not visible to the sensor.
+The color of geometry within the sensor volume that is occluded from its origin.
 
 Default: `red, 50% transparent`
 
 
 **viewshedResolution** - [[Integer]]
 
-The resolution in pixels of the viewshed.
+The resolution of the viewshed, in pixels.
 
 Default: `2048`
 

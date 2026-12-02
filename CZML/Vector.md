@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Vector
 
-Defines a graphical vector that originates at the `position` property and extends in the provided direction for the provided length.
+A graphical vector originating at an object's `position` and extending in a specified direction for a specified length.
 
 _Note: This type is an extension and may not be implemented by all CZML clients._
 
@@ -12,7 +12,7 @@ _Note: This type is an extension and may not be implemented by all CZML clients.
 
 **show** - [[Boolean]]
 
-Whether or not the vector is shown.
+Whether or not the vector will be shown.
 
 Default: `true`
 
@@ -26,19 +26,19 @@ Default: `white`
 
 **direction** - [[Direction]] - **Required**
 
-The direction of the vector.
+The direction in which the vector points.
 
 
 **length** - [[Double]]
 
-The graphical length of the vector, in meters.
+The length of the vector, in meters.
 
 Default: `1.0`
 
 
 **minimumLengthInPixels** - [[Double]]
 
-The minimum graphical length of the vector in pixels.
+The minimum displayed length of the vector, in pixels.
 
 Default: `0.0`
 

@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Fan
 
-A fan, which starts at a point or apex and extends in a specified list of directions from the apex. Each pair of directions forms a face of the fan extending to the specified radius.
+A fan originating at an object's position, defined by a list of outward directions and a radial extent.
 
 _Note: This type is an extension and may not be implemented by all CZML clients._
 
@@ -12,59 +12,59 @@ _Note: This type is an extension and may not be implemented by all CZML clients.
 
 **show** - [[Boolean]]
 
-Whether or not the fan is shown.
+Whether or not the fan will be shown.
 
 Default: `true`
 
 
 **directions** - [[DirectionList]] - **Required**
 
-The list of directions defining the fan.
+The list of outward directions defining the fan.
 
 
 **radius** - [[Double]]
 
-The radial limit of the fan. If `perDirectionRadius` is false, then this value is required.
+The radial extent of the fan. Required when `perDirectionRadius` is false.
 
 
 **perDirectionRadius** - [[Boolean]]
 
-Whether the magnitude of each direction is used instead of a constant radius.
+Whether the magnitude of each direction defines the radial extent, instead of `radius`.
 
 Default: `false`
 
 
 **material** - [[Material]]
 
-The material to display on the surface of the fan.
+The appearance of the fan's surface.
 
 Default: `solid white`
 
 
 **fill** - [[Boolean]]
 
-Whether or not the fan is filled.
+Whether or not the fan's surface will be shown.
 
 Default: `true`
 
 
 **outline** - [[Boolean]]
 
-Whether or not the fan is outlined.
+Whether or not the fan's outline will be shown.
 
 Default: `false`
 
 
 **outlineColor** - [[Color]]
 
-The color of the fan outline.
+The color of the fan's outline.
 
 Default: `black`
 
 
 **outlineWidth** - [[Double]]
 
-The width of the fan outline.
+The width of the fan's outline.
 
 Default: `1.0`
 

@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # GroundElevationVolume
 
-A volume defined by maximum and minimum ground elevation angles, clock angles, and radial limits.
+A volume originating at an object's position, defined by ground elevation angles, clock angles, and radial limits.
 
 _Note: This type is an extension and may not be implemented by all CZML clients._
 
@@ -12,70 +12,70 @@ _Note: This type is an extension and may not be implemented by all CZML clients.
 
 **show** - [[Boolean]]
 
-Whether or not the entire volume is shown.
+Whether or not the entire volume will be shown.
 
 Default: `true`
 
 
 **minimumGroundElevationAngle** - [[Double]]
 
-The minimum ground elevation angle of the volume.
+The minimum ground elevation angle, in radians, measured from the local horizontal at a point on the ellipsoid toward the volume's origin. It defines the outer (near-limb) boundary of the volume.
 
 Default: `0.0`
 
 
 **maximumGroundElevationAngle** - [[Double]]
 
-The maximum ground elevation angle of the volume.
+The maximum ground elevation angle, in radians, measured from the local horizontal at a point on the ellipsoid toward the volume's origin. It defines the inner (near-nadir) boundary of the volume.
 
-Default: `π`
+Default: `π / 2`
 
 
 **minimumClockAngle** - [[Double]]
 
-The minimum clock angle limit of the volume.
+The minimum azimuthal clock angle, in radians, about the volume's nadir axis.
 
 Default: `0.0`
 
 
 **maximumClockAngle** - [[Double]]
 
-The maximum clock angle limit of the volume.
+The maximum azimuthal clock angle, in radians, about the volume's nadir axis.
 
 Default: `2π`
 
 
 **minimumRadius** - [[Double]]
 
-The minimum radial limit of the volume.
+The minimum radial extent of the volume, in meters from its origin.
 
 Default: `0.0`
 
 
 **maximumRadius** - [[Double]]
 
-The maximum radial limit of the volume.
+The maximum radial extent of the volume, in meters from its origin.
 
 Default: `Infinity`
 
 
 **showIntersection** - [[Boolean]]
 
-Whether or not the intersection of the volume with the Earth is shown.
+Whether or not the intersection of the volume with the ellipsoid will be shown.
 
 Default: `true`
 
 
 **intersectionColor** - [[Color]]
 
-The color of the intersection of the volume with the Earth.
+The color of the line representing the intersection of the volume with the ellipsoid.
 
 Default: `white`
 
 
 **intersectionWidth** - [[Double]]
 
-The width of the intersection in pixels.
+The width, in pixels, of the line representing the intersection of the volume with the ellipsoid.
 
 Default: `1.0`
 
@@ -89,21 +89,21 @@ Default: `true`
 
 **lateralSurfaceMaterial** - [[Material]]
 
-The material to use for the volume's lateral surface, i.e., the outer sides of the volume.
+The appearance of the volume's lateral surfaces, i.e., its outer sides.
 
 Default: `solid white`
 
 
 **showEllipsoidSurfaces** - [[Boolean]]
 
-Whether or not ellipsoid surfaces are shown.
+Whether or not the portion of the ellipsoid within the volume will be shown.
 
 Default: `true`
 
 
 **ellipsoidSurfaceMaterial** - [[Material]]
 
-The material to use for the volume's ellipsoid surfaces.
+The appearance of the surface where the volume intersects the ellipsoid.
 
 Default: `solid white`
 
@@ -117,28 +117,28 @@ Default: `true`
 
 **domeSurfaceMaterial** - [[Material]]
 
-The material to use for the volume's dome surfaces.
+The appearance of the dome surfaces.
 
 Default: `solid white`
 
 
 **environmentConstraint** - [[Boolean]]
 
-Whether or not the volume will be occluded by objects in the current view of the environment, e.g. visible terrain or models.
+Whether or not the volume discards portions occluded by the environment, e.g. terrain or models.
 
 Default: `false`
 
 
 **showEnvironmentOcclusion** - [[Boolean]]
 
-Whether or not the portion of the volume occluded by the environment will be drawn with the environmentOcclusionMaterial.
+Whether or not the portion of the volume occluded by the environment will be drawn with `environmentOcclusionMaterial`. Requires `environmentConstraint` to be true.
 
 Default: `false`
 
 
 **environmentOcclusionMaterial** - [[Material]]
 
-The material to use for the portion of the volume occluded by the environment.
+The appearance of the portion of the volume occluded by the environment.
 
 Default: `solid white`
 
@@ -152,49 +152,49 @@ Default: `false`
 
 **environmentIntersectionColor** - [[Color]]
 
-The color of the intersection line between the volume and the environment.
+The color of the line where the volume intersects the environment.
 
 Default: `white`
 
 
 **environmentIntersectionWidth** - [[Double]]
 
-The width in meters of the intersection line between the volume and the environment.
+The width of the line where the volume intersects the environment, in meters.
 
 Default: `5.0`
 
 
 **showThroughEllipsoid** - [[Boolean]]
 
-Whether or not a volume intersecting the ellipsoid is drawn through the ellipsoid and potentially out to the other side.
+Whether or not a volume intersecting the ellipsoid will be drawn through the ellipsoid and potentially out to the other side.
 
 Default: `false`
 
 
 **showViewshed** - [[Boolean]]
 
-Whether or not the viewshed of the volume will be drawn.
+Whether or not the viewshed will be shown. A viewshed classifies geometry within the volume as visible or occluded from its origin.
 
 Default: `false`
 
 
 **viewshedVisibleColor** - [[Color]]
 
-The color of the scene geometry that is visible to the volume.
+The color of geometry within the volume that is visible from its origin.
 
 Default: `lime, 50% transparent`
 
 
 **viewshedOccludedColor** - [[Color]]
 
-The color of the scene geometry that is not visible to the volume.
+The color of geometry within the volume that is occluded from its origin.
 
 Default: `red, 50% transparent`
 
 
 **viewshedResolution** - [[Integer]]
 
-The resolution in pixels of the viewshed.
+The resolution of the viewshed, in pixels.
 
 Default: `2048`
 
