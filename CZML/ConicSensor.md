@@ -159,7 +159,7 @@ Default: `false`
 
 **showEnvironmentOcclusion** - [[Boolean]]
 
-Whether or not the portion of the terrain occluded by the environment will be drawn with a separate material.
+Whether or not the portion of the sensor occluded by the environment will be drawn with the environmentOcclusionMaterial.
 
 Default: `false`
 
