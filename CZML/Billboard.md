@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Billboard
 
-A billboard, or viewport-aligned image. The billboard is positioned in the scene by the `position` property. A billboard is sometimes called a marker.
+A viewport-aligned image, sometimes called a marker.
 
 **Interpolatable**: no
 
@@ -62,14 +62,14 @@ A billboard, or viewport-aligned image. The billboard is positioned in the scene
 
 **show** - [[Boolean]]
 
-Whether or not the billboard is shown.
+Whether or not the billboard will be shown.
 
 Default: `true`
 
 
 **image** - [[Uri]] - **Required**
 
-The URI of the image displayed on the billboard. For broadest client compatibility, the URI should be accessible via Cross-Origin Resource Sharing (CORS). The URI may also be a <a href="https://developer.mozilla.org/en/data_URIs">data URI</a>.
+The URI of the image displayed on the billboard. For broad compatibility, the URI should be accessible through Cross-Origin Resource Sharing (CORS). The URI may also be a <a href="https://developer.mozilla.org/en/data_URIs">data URI</a>.
 
 
 **scale** - [[Double]]

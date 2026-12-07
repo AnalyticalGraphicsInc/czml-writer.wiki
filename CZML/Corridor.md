@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Corridor
 
-A corridor, which is a shape defined by a centerline and width that conforms to the curvature of the globe. It can be placed on the surface or at altitude and can optionally be extruded into a volume.
+A region surrounding a sequence of positions, with a specified width, that follows an ellipsoid's curvature, lies on its surface or at a specified height, or is extruded to another height to form a volume.
 
 **Interpolatable**: no
 
@@ -10,7 +10,7 @@ A corridor, which is a shape defined by a centerline and width that conforms to 
 
 **show** - [[Boolean]]
 
-Whether or not the corridor is shown.
+Whether or not the corridor will be shown.
 
 Default: `true`
 
@@ -27,7 +27,7 @@ The width of the corridor, which is the distance between the edges of the corrid
 
 **height** - [[Double]]
 
-The height of the corridor, which is the altitude of the corridor relative to the surface.
+The height of the corridor relative to the reference surface.
 
 Default: `0.0`
 
@@ -41,7 +41,7 @@ Default: `NONE`
 
 **extrudedHeight** - [[Double]]
 
-The extruded height of the corridor, which is the altitude of the corridor's extruded face relative to the surface.
+The height of the corridor's extruded face relative to the reference surface.
 
 
 **extrudedHeightReference** - [[HeightReference]]
@@ -67,21 +67,21 @@ Default: `π / 180.0`
 
 **fill** - [[Boolean]]
 
-Whether or not the corridor is filled.
+Whether or not the corridor's surfaces will be shown.
 
 Default: `true`
 
 
 **material** - [[Material]]
 
-The material to display on the surface of the corridor.
+The appearance of the corridor's surfaces.
 
 Default: `solid white`
 
 
 **outline** - [[Boolean]]
 
-Whether or not the corridor is outlined.
+Whether or not the corridor's outline will be shown.
 
 Default: `false`
 

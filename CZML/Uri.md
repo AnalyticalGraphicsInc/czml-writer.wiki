@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Uri
 
-A URI value. The URI can optionally vary with time.
+A URI value.
 
 **Extends**: [[DeletableProperty]]
 

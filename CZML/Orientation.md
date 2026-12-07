@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Orientation
 
-Defines an orientation. An orientation is a rotation that takes a vector expressed in the "body" axes of the object and transforms it to the Earth fixed axes.
+A rotation from an object's body-fixed axes to the fixed axes of the central body.
 
 **Extends**: [[InterpolatableProperty]]
 

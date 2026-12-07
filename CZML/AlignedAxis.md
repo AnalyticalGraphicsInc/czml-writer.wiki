@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # AlignedAxis
 
-An aligned axis represented by a unit vector which can optionally vary over time.
+An aligned axis represented by a unit vector.
 
 **Extends**: [[InterpolatableProperty]]
 

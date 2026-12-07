@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Direction
 
-A unit vector, in world coordinates, that defines a direction.
+A vector that defines a direction.
 
 **Extends**: [[InterpolatableProperty]]
 
@@ -24,12 +24,12 @@ The direction specified as a unit spherical value `[Clock, Cone]`, in radians. T
 
 **cartesian** - [[Cartesian3Value]]
 
-The direction specified as a three-dimensional Cartesian value `[X, Y, Z]`, in world coordinates in meters.
+The direction specified as a three-dimensional Cartesian value `[X, Y, Z]`, in meters.
 
 
 **unitCartesian** - [[UnitCartesian3Value]]
 
-The direction specified as a three-dimensional unit magnitude Cartesian value `[X, Y, Z]`, in world coordinates in meters.
+The direction specified as a three-dimensional unit magnitude Cartesian value `[X, Y, Z]`.
 
 
 **reference** - [[ReferenceValue]]

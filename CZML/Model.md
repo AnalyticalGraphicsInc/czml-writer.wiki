@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Model
 
-A 3D model.
+A glTF 3D model.
 
 **Interpolatable**: no
 
@@ -10,14 +10,14 @@ A 3D model.
 
 **show** - [[Boolean]]
 
-Whether or not the model is shown.
+Whether or not the model will be shown.
 
 Default: `true`
 
 
 **gltf** - [[Uri]] - **Required**
 
-The URI of a <a href="https://github.com/KhronosGroup/glTF">glTF</a> model. For broadest client compatibility, the URI should be accessible via Cross-Origin Resource Sharing (CORS). The URI may also be a <a href="https://developer.mozilla.org/en/data_URIs">data URI</a>.
+The URI of a <a href="https://github.com/KhronosGroup/glTF">glTF</a> model. For broad compatibility, the URI should be accessible through Cross-Origin Resource Sharing (CORS). The URI may also be a <a href="https://developer.mozilla.org/en/data_URIs">data URI</a>.
 
 
 **scale** - [[Double]]
@@ -41,7 +41,7 @@ The maximum scale size of the model. This is used as an upper limit for `minimum
 
 **incrementallyLoadTextures** - [[Boolean]]
 
-Whether or not the model can be rendered before all textures have loaded.
+Whether or not the model may be displayed before all textures have loaded.
 
 Default: `true`
 
@@ -83,7 +83,7 @@ Default: `0.0`
 
 **color** - [[Color]]
 
-The color to blend with the model's rendered color.
+The color to blend with the model's source color.
 
 Default: `white`
 
@@ -97,7 +97,7 @@ Default: `HIGHLIGHT`
 
 **colorBlendAmount** - [[Double]]
 
-The color strength when `colorBlendMode` is `MIX`. A value of 0.0 results in the model's rendered color while a value of 1.0 results in a solid color, with any value in-between resulting in a mix of the two.
+The blend amount when `colorBlendMode` is `MIX`. A value of 0.0 preserves the model's source color; a value of 1.0 uses `color`; intermediate values mix the two.
 
 Default: `0.5`
 

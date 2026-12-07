@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # EllipsoidRadii
 
-The radii of an ellipsoid.
+A set of three radii defining an ellipsoid.
 
 **Extends**: [[InterpolatableProperty]]
 
@@ -14,7 +14,7 @@ The radii of an ellipsoid.
 
 **cartesian** - [[Cartesian3Value]]
 
-The radii specified as a three-dimensional Cartesian value `[X, Y, Z]`, in world coordinates in meters.
+The radii specified as a three-dimensional Cartesian value `[X, Y, Z]`, in meters.
 
 
 **reference** - [[ReferenceValue]]

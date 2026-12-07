@@ -22,11 +22,11 @@ The list of directions specified as unit spherical values `[Clock, Cone, Clock, 
 
 **cartesian** - [[Cartesian3ListValue]]
 
-The list of directions specified as three-dimensional Cartesian values `[X, Y, Z, X, Y, Z, ...]`, in world coordinates in meters.
+The list of directions specified as three-dimensional Cartesian values `[X, Y, Z, X, Y, Z, ...]`, in meters.
 
 
 **unitCartesian** - [[UnitCartesian3ListValue]]
 
-The list of directions specified as three-dimensional unit magnitude Cartesian values, `[X, Y, Z, X, Y, Z, ...]`, in world coordinates in meters.
+The list of directions specified as three-dimensional unit magnitude Cartesian values `[X, Y, Z, X, Y, Z, ...]`.
 
 

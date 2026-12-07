@@ -12,7 +12,7 @@ A list of lists of positions.
 
 **cartesian** - [[Cartesian3ListOfListsValue]]
 
-The list of lists of positions specified as three-dimensional Cartesian values, `[X, Y, Z, X, Y, Z, ...]`, in meters relative to the `referenceFrame`.
+The list of lists of positions specified as three-dimensional Cartesian values `[X, Y, Z, X, Y, Z, ...]`, in meters.
 
 
 **cartographicRadians** - [[CartographicRadiansListOfListsValue]]

@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Path
 
-A path, which is a polyline defined by the motion of an object over time. The possible vertices of the path are specified by the `position` property. Note that because clients cannot render a truly infinite path, the path must be limited, either by defining availability for this object, or by using the `leadTime` and `trailTime` properties.
+A polyline defined by an object's motion over time. Its vertices are sampled from the object's `position`. A path must be constrained in time either by the object's `availability` or by both `leadTime` and `trailTime`.
 
 **Interpolatable**: no
 
@@ -10,7 +10,7 @@ A path, which is a polyline defined by the motion of an object over time. The po
 
 **show** - [[Boolean]]
 
-Whether or not the path is shown.
+Whether or not the path will be shown.
 
 Default: `true`
 
@@ -41,7 +41,7 @@ Default: `60.0`
 
 **material** - [[PolylineMaterial]]
 
-The material to use to draw the path.
+The appearance of the path.
 
 Default: `solid white`
 

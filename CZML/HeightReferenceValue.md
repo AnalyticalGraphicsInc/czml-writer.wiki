@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # HeightReference (value)
 
-The height reference of an object, which indicates if the object's position is relative to terrain or not.
+Specifies how an object's height is determined relative to terrain.
 
 **Type**: string
 

@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # DistanceDisplayCondition
 
-Indicates the visibility of an object based on the distance to the camera.
+A condition that determines whether an object is displayed based on its distance from the viewer.
 
 **Extends**: [[InterpolatableProperty]]
 

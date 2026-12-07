@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Box
 
-A box, which is a closed rectangular cuboid.
+A rectangular cuboid.
 
 **Interpolatable**: no
 
@@ -10,7 +10,7 @@ A box, which is a closed rectangular cuboid.
 
 **show** - [[Boolean]]
 
-Whether or not the box is shown.
+Whether or not the box will be shown.
 
 Default: `true`
 
@@ -29,21 +29,21 @@ Default: `NONE`
 
 **fill** - [[Boolean]]
 
-Whether or not the box is filled.
+Whether or not the box's surfaces will be shown.
 
 Default: `true`
 
 
 **material** - [[Material]]
 
-The material to display on the surface of the box.
+The appearance of the box's surfaces.
 
 Default: `solid white`
 
 
 **outline** - [[Boolean]]
 
-Whether or not the box is outlined.
+Whether or not the box's outline will be shown.
 
 Default: `false`
 

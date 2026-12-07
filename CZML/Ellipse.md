@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Ellipse
 
-An ellipse, which is a closed curve on or above the surface of the Earth.
+An ellipse on an ellipsoid's surface or at a specified height, optionally extruded to form a volume.
 
 **Interpolatable**: no
 
@@ -10,7 +10,7 @@ An ellipse, which is a closed curve on or above the surface of the Earth.
 
 **show** - [[Boolean]]
 
-Whether or not the ellipse is shown.
+Whether or not the ellipse will be shown.
 
 Default: `true`
 
@@ -27,7 +27,7 @@ The length of the ellipse's semi-minor axis in meters.
 
 **height** - [[Double]]
 
-The altitude of the ellipse relative to the surface.
+The height of the ellipse relative to the reference surface.
 
 Default: `0.0`
 
@@ -41,7 +41,7 @@ Default: `NONE`
 
 **extrudedHeight** - [[Double]]
 
-The altitude of the ellipse's extruded face relative to the surface.
+The height of the ellipse's extruded face relative to the reference surface.
 
 
 **extrudedHeightReference** - [[HeightReference]]
@@ -74,21 +74,21 @@ Default: `π / 180.0`
 
 **fill** - [[Boolean]]
 
-Whether or not the ellipse is filled.
+Whether or not the ellipse's surfaces will be shown.
 
 Default: `true`
 
 
 **material** - [[Material]]
 
-The material to use to fill the ellipse.
+The appearance of the ellipse's surfaces.
 
 Default: `solid white`
 
 
 **outline** - [[Boolean]]
 
-Whether or not the ellipse is outlined.
+Whether or not the ellipse's outline will be shown.
 
 Default: `false`
 

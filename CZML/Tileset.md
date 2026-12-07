@@ -10,14 +10,14 @@ A 3D Tiles tileset.
 
 **show** - [[Boolean]]
 
-Whether or not the tileset is shown.
+Whether or not the tileset will be shown.
 
 Default: `true`
 
 
 **uri** - [[Uri]] - **Required**
 
-The URI of a 3D tiles tileset. For broadest client compatibility, the URI should be accessible via Cross-Origin Resource Sharing (CORS).
+The URI of a 3D Tiles tileset. For broadest compatibility, the URI should be accessible through Cross-Origin Resource Sharing (CORS).
 
 
 **maximumScreenSpaceError** - [[Double]]

@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Point
 
-A point, or viewport-aligned circle.
+A point displayed as a viewport-aligned circle.
 
 **Interpolatable**: no
 
@@ -10,7 +10,7 @@ A point, or viewport-aligned circle.
 
 **show** - [[Boolean]]
 
-Whether or not the point is shown.
+Whether or not the point will be shown.
 
 Default: `true`
 

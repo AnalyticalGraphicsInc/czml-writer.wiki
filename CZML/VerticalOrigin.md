@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # VerticalOrigin
 
-The vertical origin of an element, which can optionally vary over time. It controls whether the element is bottom-, center-, or top-aligned with the `position`.
+The vertical origin of an element. It controls whether the element is bottom-, center-, or top-aligned with the `position`.
 
 **Extends**: [[DeletableProperty]]
 

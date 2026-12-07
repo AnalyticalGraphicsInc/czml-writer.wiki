@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Position
 
-Defines a position. The position can optionally vary over time.
+A location in a coordinate system.
 
 **Extends**: [[InterpolatableProperty]]
 
@@ -56,7 +56,7 @@ The position specified in Cartographic WGS84 coordinates, `[Longitude, Latitude,
 
 **cartesianVelocity** - [[Cartesian3VelocityValue]]
 
-The position and velocity specified as a three-dimensional Cartesian value and its derivative, `[X, Y, Z, dX, dY, dZ]`, in meters relative to the `referenceFrame`.
+The position and velocity specified as a three-dimensional Cartesian value and its derivative, `[X, Y, Z, dX, dY, dZ]`, where X, Y, and Z are in meters and dX, dY, and dZ are in meters per second, relative to the `referenceFrame`.
 
 
 **reference** - [[ReferenceValue]]

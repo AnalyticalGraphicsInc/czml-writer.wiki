@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Clock
 
-Initial settings for a simulated clock when a document is loaded. The start and stop time are configured using the interval property.
+Initial settings for a simulated clock when a document is loaded. The start and stop times are configured using the `interval` property.
 
 **Interpolatable**: no
 

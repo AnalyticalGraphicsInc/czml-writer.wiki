@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Color
 
-A color. The color can optionally vary over time.
+A color.
 
 **Extends**: [[InterpolatableProperty]]
 

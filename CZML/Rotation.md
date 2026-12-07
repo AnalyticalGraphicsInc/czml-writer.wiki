@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Rotation
 
-Defines a rotation that transforms a vector expressed in one axes and transforms it to another.
+A transformation that rotates a vector from one set of axes to another.
 
 **Extends**: [[InterpolatableProperty]]
 

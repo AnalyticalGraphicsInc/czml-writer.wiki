@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # String
 
-A string value. The string can optionally vary with time.
+A string value.
 
 **Extends**: [[DeletableProperty]]
 

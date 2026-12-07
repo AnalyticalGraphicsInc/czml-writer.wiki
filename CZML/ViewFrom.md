@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # ViewFrom
 
-A suggested initial camera position offset when tracking this object, specified as a Cartesian position. Typically defined in the East (x), North (y), Up (z) reference frame relative to the object's position, but may use another frame depending on the object's velocity.
+A suggested initial viewpoint offset when tracking an object, specified as a Cartesian position relative to the object's `position`. It is typically expressed in the local east, north, up frame.
 
 **Extends**: [[InterpolatableProperty]]
 
@@ -24,7 +24,7 @@ A suggested initial camera position offset when tracking this object, specified 
 
 **cartesian** - [[Cartesian3Value]]
 
-The offset specified as a three-dimensional Cartesian value `[X, Y, Z]`.
+The offset specified as a three-dimensional Cartesian value `[X, Y, Z]`, in meters.
 
 
 **reference** - [[ReferenceValue]]

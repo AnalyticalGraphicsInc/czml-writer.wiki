@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # HorizontalOrigin
 
-The horizontal origin of an element, which can optionally vary over time. It controls whether the element is left-, center-, or right-aligned with the `position`.
+The horizontal origin of an element. It controls whether the element is left-, center-, or right-aligned with the `position`.
 
 **Extends**: [[DeletableProperty]]
 

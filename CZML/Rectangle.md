@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Rectangle
 
-A cartographic rectangle, which conforms to the curvature of the globe and can be placed on the surface or at altitude and can optionally be extruded into a volume.
+A region specified by west and east longitudes and south and north latitudes, on an ellipsoid's surface or at a specified height, optionally extruded to form a volume.
 
 **Interpolatable**: no
 
@@ -10,7 +10,7 @@ A cartographic rectangle, which conforms to the curvature of the globe and can b
 
 **show** - [[Boolean]]
 
-Whether or not the rectangle is shown.
+Whether or not the rectangle will be shown.
 
 Default: `true`
 
@@ -22,7 +22,7 @@ The coordinates of the rectangle.
 
 **height** - [[Double]]
 
-The height of the rectangle.
+The height of the rectangle relative to the reference surface.
 
 Default: `0.0`
 
@@ -36,7 +36,7 @@ Default: `NONE`
 
 **extrudedHeight** - [[Double]]
 
-The extruded height of the rectangle.
+The height of the rectangle's extruded face relative to the reference surface.
 
 
 **extrudedHeightReference** - [[HeightReference]]
@@ -69,21 +69,21 @@ Default: `π / 180.0`
 
 **fill** - [[Boolean]]
 
-Whether or not the rectangle is filled.
+Whether or not the rectangle's surfaces will be shown.
 
 Default: `true`
 
 
 **material** - [[Material]]
 
-The material to display on the surface of the rectangle.
+The appearance of the rectangle's surfaces.
 
 Default: `solid white`
 
 
 **outline** - [[Boolean]]
 
-Whether or not the rectangle is outlined.
+Whether or not the rectangle's outline will be shown.
 
 Default: `false`
 

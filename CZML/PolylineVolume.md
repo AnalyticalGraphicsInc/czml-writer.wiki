@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # PolylineVolume
 
-A polyline with a volume, defined as a 2D shape extruded along a polyline that conforms to the curvature of the globe.
+A volume defined by a two-dimensional shape extruded along a polyline that follows an ellipsoid's curvature.
 
 **Interpolatable**: no
 
@@ -10,7 +10,7 @@ A polyline with a volume, defined as a 2D shape extruded along a polyline that c
 
 **show** - [[Boolean]]
 
-Whether or not the volume is shown.
+Whether or not the volume will be shown.
 
 Default: `true`
 
@@ -41,21 +41,21 @@ Default: `π / 180.0`
 
 **fill** - [[Boolean]]
 
-Whether or not the volume is filled.
+Whether or not the volume's surfaces will be shown.
 
 Default: `true`
 
 
 **material** - [[Material]]
 
-The material to use to fill the volume.
+The appearance of the volume's surfaces.
 
 Default: `solid white`
 
 
 **outline** - [[Boolean]]
 
-Whether or not the volume is outlined.
+Whether or not the volume's outline will be shown.
 
 Default: `false`
 

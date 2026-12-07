@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Fan
 
-A fan originating at an object's position, defined by a list of outward directions and a radial extent.
+A fan originating at an object's position, defined by a list of outward `directions` and a radial extent.
 
 _Note: This type is an extension and may not be implemented by all CZML clients._
 

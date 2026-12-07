@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Cylinder
 
-A cylinder, truncated cone, or cone defined by a length, top radius, and bottom radius.
+A cylinder, truncated cone, or cone defined by a length and top and bottom radii.
 
 **Interpolatable**: no
 
@@ -10,7 +10,7 @@ A cylinder, truncated cone, or cone defined by a length, top radius, and bottom 
 
 **show** - [[Boolean]]
 
-Whether or not the cylinder is shown.
+Whether or not the cylinder will be shown.
 
 Default: `true`
 
@@ -39,21 +39,21 @@ Default: `NONE`
 
 **fill** - [[Boolean]]
 
-Whether or not the cylinder is filled.
+Whether or not the cylinder's surfaces will be shown.
 
 Default: `true`
 
 
 **material** - [[Material]]
 
-The material to display on the surface of the cylinder.
+The appearance of the cylinder's surfaces.
 
 Default: `solid white`
 
 
 **outline** - [[Boolean]]
 
-Whether or not the cylinder is outlined.
+Whether or not the cylinder's outline will be shown.
 
 Default: `false`
 

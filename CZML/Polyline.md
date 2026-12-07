@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Polyline
 
-A polyline, which is a line in the scene composed of multiple segments.
+A line defined by a sequence of `positions`.
 
 **Interpolatable**: no
 
@@ -10,14 +10,14 @@ A polyline, which is a line in the scene composed of multiple segments.
 
 **show** - [[Boolean]]
 
-Whether or not the polyline is shown.
+Whether or not the polyline will be shown.
 
 Default: `true`
 
 
 **positions** - [[PositionList]] - **Required**
 
-The array of positions defining the polyline as a line strip.
+The array of positions defining the polyline.
 
 
 **arcType** - [[ArcType]]
@@ -43,7 +43,7 @@ Default: `π / 180.0`
 
 **material** - [[PolylineMaterial]]
 
-The material to use to draw the polyline.
+The appearance of the polyline.
 
 Default: `solid white`
 
@@ -64,7 +64,7 @@ Default: `DISABLED`
 
 **depthFailMaterial** - [[PolylineMaterial]]
 
-The material to use to draw the polyline when it is below the terrain.
+The appearance of portions of the polyline that are occluded by terrain.
 
 
 **distanceDisplayCondition** - [[DistanceDisplayCondition]]

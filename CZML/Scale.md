@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Scale
 
-A scaling factor which can optionally vary over time.
+A scaling factor.
 
 **Extends**: [[InterpolatableProperty]]
 

@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Polygon
 
-A polygon, which is a closed figure on the surface of the Earth.
+A closed region defined by an outer boundary and optional interior holes, on an ellipsoid's surface or at a uniform or per-position height, optionally extruded to form a volume.
 
 **Interpolatable**: no
 
@@ -10,7 +10,7 @@ A polygon, which is a closed figure on the surface of the Earth.
 
 **show** - [[Boolean]]
 
-Whether or not the polygon is shown.
+Whether or not the polygon will be shown.
 
 Default: `true`
 
@@ -74,21 +74,21 @@ Default: `π / 180.0`
 
 **fill** - [[Boolean]]
 
-Whether or not the polygon is filled.
+Whether or not the polygon's surfaces will be shown.
 
 Default: `true`
 
 
 **material** - [[Material]]
 
-The material to use to fill the polygon.
+The appearance of the polygon's surfaces.
 
 Default: `solid white`
 
 
 **outline** - [[Boolean]]
 
-Whether or not the polygon is outlined.
+Whether or not the polygon's outline will be shown.
 
 Default: `false`
 

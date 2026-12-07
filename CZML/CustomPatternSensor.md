@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # CustomPatternSensor
 
-A sensor volume originating at an object's position, defined by a list of directions and radial limits.
+A sensor volume originating at an object's position, defined by a list of `directions` and radial limits.
 
 _Note: This type is an extension and may not be implemented by all CZML clients._
 

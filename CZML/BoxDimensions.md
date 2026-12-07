@@ -14,7 +14,7 @@ The width, depth, and height of a box.
 
 **cartesian** - [[Cartesian3Value]]
 
-The dimensions specified as a three-dimensional Cartesian value `[X, Y, Z]`, with X representing width, Y representing depth, and Z representing height, in world coordinates in meters.
+The dimensions specified as a three-dimensional Cartesian value `[X, Y, Z]`, in meters, where X is width, Y is depth, and Z is height.
 
 
 **reference** - [[ReferenceValue]]

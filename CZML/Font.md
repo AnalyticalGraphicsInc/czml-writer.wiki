@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Font
 
-A font used to draw text. Fonts are specified using the same syntax as the CSS "font" property.
+A font used to draw text. Fonts are specified using the same syntax as the CSS `font` property.
 
 **Extends**: [[DeletableProperty]]
 
@@ -12,7 +12,7 @@ A font used to draw text. Fonts are specified using the same syntax as the CSS "
 
 **font** - [[FontValue]]
 
-The font, specified using the same syntax as the CSS "font" property.
+The font, specified using the same syntax as the CSS `font` property.
 
 
 **reference** - [[ReferenceValue]]

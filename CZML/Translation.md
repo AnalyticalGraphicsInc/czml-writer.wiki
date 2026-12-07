@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Translation
 
-A translational offset which can optionally vary over time.
+A translational offset.
 
 **Extends**: [[InterpolatableProperty]]
 

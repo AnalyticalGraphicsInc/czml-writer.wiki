@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Wall
 
-A two-dimensional wall defined as a line strip and optional maximum and minimum heights, which conforms to the curvature of the globe and can be placed along the surface or at altitude.
+A vertical surface defined along a sequence of positions, with optional minimum and maximum heights at each position, that follows an ellipsoid's curvature.
 
 **Interpolatable**: no
 
@@ -10,7 +10,7 @@ A two-dimensional wall defined as a line strip and optional maximum and minimum 
 
 **show** - [[Boolean]]
 
-Whether or not the wall is shown.
+Whether or not the wall will be shown.
 
 Default: `true`
 
@@ -39,21 +39,21 @@ Default: `π / 180.0`
 
 **fill** - [[Boolean]]
 
-Whether or not the wall is filled.
+Whether or not the wall's surface will be shown.
 
 Default: `true`
 
 
 **material** - [[Material]]
 
-The material to display on the surface of the wall.
+The appearance of the wall's surface.
 
 Default: `solid white`
 
 
 **outline** - [[Boolean]]
 
-Whether or not the wall is outlined.
+Whether or not the wall's outline will be shown.
 
 Default: `false`
 

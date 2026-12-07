@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # EyeOffset
 
-An offset in eye coordinates which can optionally vary over time. Eye coordinates are a left-handed coordinate system where the X-axis points toward the viewer's right, the Y-axis poitns up, and the Z-axis points into the screen.
+An offset in eye coordinates. Eye coordinates are a left-handed coordinate system where the X-axis points toward the viewer's right, the Y-axis points up, and the Z-axis points into the screen.
 
 **Extends**: [[InterpolatableProperty]]
 

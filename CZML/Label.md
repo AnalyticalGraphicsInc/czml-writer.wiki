@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Label
 
-A string of text.
+A text label.
 
 **Interpolatable**: no
 
@@ -10,7 +10,7 @@ A string of text.
 
 **show** - [[Boolean]]
 
-Whether or not the label is shown.
+Whether or not the label will be shown.
 
 Default: `true`
 
@@ -36,14 +36,14 @@ Default: `FILL`
 
 **scale** - [[Double]]
 
-The scale of the label. The scale is multiplied with the pixel size of the label's text. For example, if the scale is 2.0, the label will be rendered with twice the number of pixels, in each direction, of the text.
+The uniform scale applied to the label's dimensions in pixels. For example, a scale of 2.0 doubles its width and height in pixels.
 
 Default: `1.0`
 
 
 **showBackground** - [[Boolean]]
 
-Whether or not a background behind the label is shown.
+Whether or not a background behind the label will be shown.
 
 Default: `false`
 

@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Ellipsoid
 
-A closed quadric surface that is a three-dimensional analogue of an ellipse.
+An ellipsoid defined by three radii.
 
 **Interpolatable**: no
 
@@ -10,7 +10,7 @@ A closed quadric surface that is a three-dimensional analogue of an ellipse.
 
 **show** - [[Boolean]]
 
-Whether or not the ellipsoid is shown.
+Whether or not the ellipsoid will be shown.
 
 Default: `true`
 
@@ -62,21 +62,21 @@ Default: `NONE`
 
 **fill** - [[Boolean]]
 
-Whether or not the ellipsoid is filled.
+Whether or not the ellipsoid's surfaces will be shown.
 
 Default: `true`
 
 
 **material** - [[Material]]
 
-The material to display on the surface of the ellipsoid.
+The appearance of the ellipsoid's surfaces.
 
 Default: `solid white`
 
 
 **outline** - [[Boolean]]
 
-Whether or not the ellipsoid is outlined.
+Whether or not the ellipsoid's outline will be shown.
 
 Default: `false`
 

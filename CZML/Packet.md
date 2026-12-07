@@ -2,7 +2,7 @@ This page describes the possible content of a CZML document or stream. Please re
 
 # Packet
 
-Describes the graphical properties of a single object in a scene, such as a single aircraft.
+A JSON object describing either the document object or a single object, such as an aircraft, vehicle, or spacecraft.
 
 **Interpolatable**: no
 
@@ -77,12 +77,12 @@ Describes the graphical properties of a single object in a scene, such as a sing
 
 **id** - string
 
-The ID of the object described by this packet. IDs do not need to be GUIDs, but they do need to uniquely identify a single object within a CZML source and any other CZML sources loaded into the same scope. If this property is not specified, the client will automatically generate a unique one. However, this prevents later packets from referring to this object in order to add more data to it.
+The ID of the object described by this packet. IDs do not need to be GUIDs, but they must uniquely identify an object within a CZML source and any other CZML sources loaded into the same scope. If omitted, the client assigns a unique ID, which prevents later packets from adding data to the object.
 
 
 **delete** - boolean
 
-Whether the client should delete all existing data for this object, identified by ID. If true, all other properties in this packet will be ignored.
+Whether all existing data for the object identified by `id` will be deleted. If true, all other properties in this packet will be ignored.
 
 
 **name** - string
@@ -112,7 +112,7 @@ The CZML version being written. Only valid on the document object.
 
 **availability** - [[TimeIntervalCollection]]
 
-The set of time intervals over which data for an object is available. The property can be a single string specifying a single interval, or an array of strings representing intervals. A later CZML packet can update this availability if it changes or is found to be incorrect. For example, an SGP4 propagator may initially report availability for all time, but then later the propagator throws an exception and the availability can be adjusted to end at that time. If this optional property is not present, the object is assumed to be available for all time. Availability is scoped to a particular CZML stream, so two different streams can list different availability for a single object. Within a single stream, the last availability stated for an object is the one in effect and any availabilities in previous packets are ignored. If an object is not available at a time, the client will not draw that object.
+The time intervals during which an object's data is available. An object is not displayed outside its availability. If not specified, the object is considered available for all time. The property may be a single interval string or an array of interval strings. A later packet can replace the availability if it changes or if a constraint on the object's availability is identified later. For example, an object initially considered available for all time may later have its availability limited to finite intervals. Availability is scoped to a CZML stream; within a stream, the last availability for an object is in effect.
 
 Default: `0000-00-00T00:00:00Z/9999-12-31T24:00:00Z`
 
@@ -167,77 +167,77 @@ The orientation of the object in the world. The orientation has no direct visual
 
 **viewFrom** - [[ViewFrom]]
 
-A suggested camera location when viewing this object. The property is specified as a Cartesian position in the East (x), North (y), Up (z) reference frame relative to the object's position.
+A suggested initial viewpoint offset when tracking an object, specified as a Cartesian position relative to the object's `position`. It is typically expressed in the local east, north, up frame.
 
 
 **billboard** - [[Billboard]]
 
-A billboard, or viewport-aligned image, sometimes called a marker. The billboard is positioned in the scene by the `position` property.
+A viewport-aligned image, sometimes called a marker.
 
 
 **box** - [[Box]]
 
-A box, which is a closed rectangular cuboid. The box is positioned and oriented using the `position` and `orientation` properties.
+A rectangular cuboid.
 
 
 **corridor** - [[Corridor]]
 
-A corridor, which is a shape defined by a centerline and width.
+A region surrounding a sequence of positions, with a specified width.
 
 
 **cylinder** - [[Cylinder]]
 
-A cylinder, truncated cone, or cone defined by a length, top radius, and bottom radius. The cylinder is positioned and oriented using the `position` and `orientation` properties.
+A cylinder, truncated cone, or cone defined by a length and top and bottom radii.
 
 
 **ellipse** - [[Ellipse]]
 
-An ellipse, which is a closed curve on the surface of the Earth. The ellipse is positioned using the `position` property.
+An ellipse.
 
 
 **ellipsoid** - [[Ellipsoid]]
 
-An ellipsoid, which is a closed quadric surface that is a three-dimensional analogue of an ellipse. The ellipsoid is positioned and oriented using the `position` and `orientation` properties.
+An ellipsoid defined by three radii.
 
 
 **label** - [[Label]]
 
-A string of text. The label is positioned in the scene by the `position` property.
+A text label.
 
 
 **model** - [[Model]]
 
-A 3D model. The model is positioned and oriented using the `position` and `orientation` properties.
+A glTF 3D model.
 
 
 **path** - [[Path]]
 
-A path, which is a polyline defined by the motion of an object over time. The possible vertices of the path are specified by the `position` property.
+A path is a polyline defined by an object's motion over time. Its vertices are sampled from the object's `position`.
 
 
 **point** - [[Point]]
 
-A point, or viewport-aligned circle. The point is positioned in the scene by the `position` property.
+A point displayed as a viewport-aligned circle.
 
 
 **polygon** - [[Polygon]]
 
-A polygon, which is a closed figure on the surface of the Earth.
+A closed region defined by an outer boundary and optional interior holes.
 
 
 **polyline** - [[Polyline]]
 
-A polyline, which is a line in the scene composed of multiple segments.
+A line defined by a sequence of `positions`.
 
 
 **polylineVolume** - [[PolylineVolume]]
 
-A polyline with a volume, defined as a 2D shape extruded along a polyline.
+A volume defined by a two-dimensional shape extruded along a polyline.
 
 
 **rectangle** - [[Rectangle]]
 
-A cartographic rectangle, which conforms to the curvature of the globe and can be placed along the surface or at altitude.
+A region specified by west and east longitudes and south and north latitudes.
 
 
 **tileset** - [[Tileset]]
@@ -247,36 +247,36 @@ A 3D Tiles tileset.
 
 **wall** - [[Wall]]
 
-A two-dimensional wall which conforms to the curvature of the globe and can be placed along the surface or at altitude.
+A vertical surface defined along a sequence of positions.
 
 
 **agi_conicSensor** - [[ConicSensor]]
 
-A conical sensor volume taking into account occlusion of an ellipsoid, i.e., the globe. The sensor is positioned and oriented using the `position` and `orientation` properties.
+A conical sensor volume originating at the object's `position` and oriented by its `orientation`.
 
 
 **agi_customPatternSensor** - [[CustomPatternSensor]]
 
-A custom sensor volume taking into account occlusion of an ellipsoid, i.e., the globe. The sensor is positioned and oriented using the `position` and `orientation` properties.
+A sensor volume originating at the object's `position` and oriented by its `orientation`, with a boundary defined by `directions`.
 
 
 **agi_rectangularSensor** - [[RectangularSensor]]
 
-A rectangular pyramid sensor volume taking into account occlusion of an ellipsoid, i.e., the globe. The sensor is positioned and oriented using the `position` and `orientation` properties.
+A rectangular-pyramid sensor volume originating at the object's `position` and oriented by its `orientation`.
 
 
 **agi_groundElevationVolume** - [[GroundElevationVolume]]
 
-A volume defined by maximum and minimum ground elevation angles.
+A volume originating at the object's `position` and oriented by its `orientation`, defined by ground elevation angles, clock angles, and radial limits.
 
 
 **agi_fan** - [[Fan]]
 
-Defines a fan, which starts at a point or apex and extends in a specified list of directions from the apex. Each pair of directions forms a face of the fan extending to the specified radius. The fan is positioned and oriented using the `position` and `orientation` properties.
+A fan originating at the object's `position` and oriented by its `orientation`, defined by a list of outward `directions` and a radial extent.
 
 
 **agi_vector** - [[Vector]]
 
-Defines a graphical vector that originates at the `position` property and extends in the provided direction for the provided length. The vector is positioned using the `position` property.
+A graphical vector originating at the object's `position` and extending in a specified direction for a specified length.
 
 
